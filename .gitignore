@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+# generated datasets (produced on demand by load_data.py)
+*/dataset/*.json
+*/dataset/*.csv
